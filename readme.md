@@ -24,7 +24,7 @@ Algunas imagenes han sido creadas con IA generativa y solo existen como placehol
 
 Basicamente cualquier cosa que tenga mas de 4Gb en RAM y un procesador de x64 deberia funcionar sin problemas, a nivel de procesador se privilegia que tenga al menos 4 hilos.
 
-## Descarga e Instalacion
+## Descarga
 
 Desde la pestaña de *Releases* se deben descargar las dos partes correspondientes a la imagen ISO, unirlas y verificar su integridad con la firma SHA256 proporcionada (SHA256SUMS)
 
@@ -35,6 +35,26 @@ En Linux seria asi:
 Una vez construido verificamos la integridad usando los checksums:
 
     sha256sum -c SHA256SUMS
+
+Con la imagen ISO reconstruida, debe ser escrita sobre un medio apto para bootear, la imagen posee soporte tanto para MBR como EFI, en Windows se puede usar Rufus (testeado con exito), en linux la forma mas facil es usar dd.
+
+## Instalacion
+
+Una vez dentro del entorno de Hyprland:
+
+ATENCION: ¡LA INSTALACION REQUIERE ACCESO A INTERNET, SE PRIVILEGIA EL ACCESO POR CABLE YA QUE LA ESTABILIDAD ES CLAVE PARA NO TENER ERRORES!
+
+1) Presionar la combinacion SUPER+R para activar el launcher de aplicaciones (Tecla Windows + R) y seleccionar wiwiOS Install
+2) Seleccionar el tipo de instalacion (guiada o avanzada)
+3) En la instalacion guiada lo minimo que se requiere es:
+       a) Configurar un hostname
+       b) Asignarle una contraseña al usuario root
+       c) Crear un usuario (con permisos de sudo)
+       d) particionar el disco (se recomienda btrfs con snapshots, usando los subvolumenes propuestos por el instalador)
+4) Presionar Install en el menu principal y esperar a que termine el proceso
+5) Seleccionar reiniciar en el menu, retirar el medio de instalacion y bootear el sistema.
+
+Tanto la instalacion Avanzada como el particionado requieren especial atencion de lo que se esta haciendo, el sistema funciona en entornos dual-boot siempre y cuando el usuario entienda y prepare su sistema para este tipo de instalacion, el gestor de arranque predeterminado es systemd-boot.
 
 ## Licenciamiento
 
