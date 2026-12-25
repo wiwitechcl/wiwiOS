@@ -81,4 +81,5 @@ El usuario es totalmente responsable por cumplir con todas las leyes aplicadas y
 -Cleanup del codigo para su publicacion
 
 **wiwiTECH - 2026**
+
 **Hecho en Chile con ❤️**
