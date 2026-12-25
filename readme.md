@@ -77,8 +77,11 @@ El usuario es totalmente responsable por cumplir con todas las leyes aplicadas y
 ## Por hacer
 
 -Generar imagenes originales donde corresponda.
+
 -Optimizar el tamaño de la imagen ISO.
+
 -Cleanup del codigo para su publicacion
+
 
 **wiwiTECH - 2026**
 
