@@ -30,7 +30,7 @@ Desde la pestaña de *Releases* se deben descargar las dos partes correspondient
 
 En Linux seria asi:
 
-    cat wiwiOS-0.2.2-rc1-x86_64.iso.*.part > wiwiOS-0.2.2-rc1-x86_64.iso
+    cat wiwiOS-1.0-beta1-x86_64.iso.*.part > wiwiOS-v1.0-beta1-x86_64.iso
 
 Una vez construido verificamos la integridad usando los checksums:
 
