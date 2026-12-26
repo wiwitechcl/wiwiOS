@@ -6,9 +6,9 @@ wiwiOS es una distribucion/personalizacion sobre ArchLinux, que incluye su propi
 
 # RELEASE
 
-**Release actual:** 0.2.2 RC1
+**Release actual:** v1.0-beta1
 
-**Estado:** Release Candidate
+**Estado:** Beta
 
 **Arquitectura:** x86_64
 
